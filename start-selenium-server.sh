@@ -1,0 +1,1 @@
+java -jar ./src/test/java/invitro/ru/automation/grid/selenium-server-standalone.jar -role hub
