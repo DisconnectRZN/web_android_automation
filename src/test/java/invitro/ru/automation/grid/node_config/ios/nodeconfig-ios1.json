@@ -1,0 +1,34 @@
+{
+  "capabilities": [
+    {
+      "deviceName": "autoiPhone12-14-5",
+      "platformVersion": "14.5",
+      "maxInstances": 1,
+      "platformName": "iOS",
+      "browserName": "Safari",
+      "language": "ru",
+      "locale": "RU",
+      "session-override": true,
+      "safariAllowPopups": true,
+      "appium:mjpegServerPort": 9115
+    }
+  ],
+  "configuration": {
+    "nodeTimeout": 120,
+    "autoAcceptAlerts": true,
+    "safariAllowPopups": true,
+    "port": 4723,
+    "host": "127.0.0.1",
+    "Host": "127.0.0.1",
+    "cleanUpCycle": 2000,
+    "timeout": 30000,
+    "maxSession": 1,
+    "register": true,
+    "registerCycle": 10000,
+    "hubPort": 4444,
+    "proxy": "org.openqa.grid.selenium.proxy.DefaultRemoteProxy",
+    "hubHost": "127.0.0.1",
+    "hubProtocol": "http",
+    "acceptAlertButtonSelector": true
+  }
+}
